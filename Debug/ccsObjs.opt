@@ -1,0 +1,14 @@
+"./Main.o"
+"./ti_msp_dl_config.o"
+"./startup_mspm0g350x_ticlang.o"
+"./hardware/Board.o"
+"./hardware/Encoder.o"
+"./hardware/Grey.o"
+"./hardware/K230.o"
+"./hardware/Motor.o"
+"./hardware/STEP_MOTOR.o"
+"./hardware/Task.o"
+"./hardware/Uart.o"
+-l"./device_linker.cmd"
+-ldevice.cmd.genlibs
+-llibc.a
